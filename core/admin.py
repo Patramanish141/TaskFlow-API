@@ -1,0 +1,7 @@
+# Access Token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzg1MTczODc1LCJpYXQiOjE3ODUxNzM1NzUsImp0aSI6ImM3OGFjZDMwOTU5MDRkMzdiOTMzN2U1YjVkMDIxOWRmIiwidXNlcl9pZCI6IjEifQ.fC8XS_Cz-5iR6cK-ryTfSWVZsDj9XeZ9kKcO2sVqHcA"
+
+from django.contrib import admin
+from .models import Project, Task
+
+admin.site.register(Project)
+admin.site.register(Task)
